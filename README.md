@@ -62,3 +62,4 @@ The working shows how each variance is obtained, for example Uniform: variance =
 | G/G/1 | arrival Gamma(mean 5, variance 12.5); service Normal(mean 4, variance 1) | 80% | 0.8827 | 1.6827 | 4.4135 | 8.4135 |
 
 Check: G/G/1 with exponential arrivals and exponential service gives exactly the M/M/1 answer.
+"# Queueing-Model" 
