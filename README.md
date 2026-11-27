@@ -63,3 +63,4 @@ The working shows how each variance is obtained, for example Uniform: variance =
 
 Check: G/G/1 with exponential arrivals and exponential service gives exactly the M/M/1 answer.
 "# Queueing-Model" 
+"# Queueing-Model" 
